@@ -1,0 +1,51 @@
+{
+  "name": "configguard",
+  "version": "1.0.0",
+  "description": "TypeScript configuration management with automatic usage tracking",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "directories": {
+    "example": "examples",
+    "test": "test"
+  },
+  "scripts": {
+    "dev": "ts-node src/usage-example.ts",
+    "build": "tsc",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "keywords": [
+    "config",
+    "configuration",
+    "settings",
+    "env",
+    "environment",
+    "yaml",
+    "json",
+    "validation",
+    "zod",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^24.10.1",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "commander": "^14.0.2",
+    "deepmerge": "^4.3.1",
+    "dotenv": "^17.2.3",
+    "fs": "^0.0.1-security",
+    "js-yaml": "^4.1.1",
+    "path": "^0.12.7",
+    "source-map-support": "^0.5.21",
+    "zod": "^4.1.12"
+  }
+}
